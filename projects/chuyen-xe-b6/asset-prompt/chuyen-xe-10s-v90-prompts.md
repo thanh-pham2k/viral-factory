@@ -2,7 +2,7 @@
 
 ## Workflow Handoff
 
-1. **Producer Agent (ImageGen):** Read each independent prompt inside the ```` ``` ```` code blocks below, generate the image, and save it into `../inbox/` with the **exact filename** specified for each prompt (`sheet-3x3.png`, `bg-clean.png`, `fg-parallax.png`).
+1. **Producer Agent (ImageGen):** Read each independent prompt inside the ```` ``` ```` code blocks below, generate the image, and save it into `../../../inbox/` with the **exact filename** specified for each prompt (`sheet-3x3.png`, `bg-clean.png`, `fg-parallax.png`).
 2. **Adapter Agent (HK V90 Pipeline):** Split `inbox/sheet-3x3.png` into the 9 sprites, extract alpha for `fg-parallax.png`, bind everything into the HK V90 rig (`ink-stroke.png` limbs, 4x procedural facial animation, premultiplied float32 compositing, garment alpha-matte sleeve masking), render the 10-second demo, and move processed prompts + raw inbox assets into `../archive/`.
 
 ---
@@ -26,7 +26,7 @@
 ## Prompt 1 — 3x3 Character & Prop Sprite Sheet (`inbox/sheet-3x3.png`)
 
 * **Aspect Ratio:** `1:1` (e.g. `2048x2048` or `1536x1536`)
-* **Output Path:** `../inbox/sheet-3x3.png`
+* **Output Path:** `../../../inbox/sheet-3x3.png`
 
 ```text
 2D hand-painted animation sprite sheet in 1990s Hong Kong storybook gouache and warm dark-brown ink outline style (#282024), soft watercolor paper texture, clean cel-shaded flat-pastel colors, arranged in a strict invisible 3x3 grid of 9 equal square cells on a 100% pure flat solid white background (#FFFFFF). ZERO drawn grid lines, ZERO borders, ZERO text, ZERO numbers, ZERO drop shadows on the white background, generous white margin inside every cell so no item touches a cell boundary or another item.
@@ -52,7 +52,7 @@ Row 3 (Bottom):
 ## Prompt 2 — Clean Wide Midnight Background (`inbox/bg-clean.png`)
 
 * **Aspect Ratio:** `16:9` (or `3:2`, wide horizontal plate for smooth camera pan/zoom)
-* **Output Path:** `../inbox/bg-clean.png`
+* **Output Path:** `../../../inbox/bg-clean.png`
 
 ```text
 Wide horizontal 2D hand-painted background plate in 1990s Hong Kong animated film gouache and watercolor style with soft warm dark-brown ink linework. A quiet midnight alleyway running beside an old weathered mossy red-brick cemetery wall. On the left, an aged stone cemetery gate pillar with subtle moss; behind the brick wall, silhouettes of old stone tombstones and dark overhanging night trees against a deep indigo-blue night sky. A vintage iron streetlamp casts a warm amber-gold glow onto the damp asphalt road and sidewalk below. Rich atmospheric lighting, clean uncluttered road surface in the lower third for character staging. Strictly NO people, NO pedestrians, NO motorcycles, NO cars, NO text, NO watermarks.
@@ -63,7 +63,7 @@ Wide horizontal 2D hand-painted background plate in 1990s Hong Kong animated fil
 ## Prompt 3 — Foreground Parallax Occluder (`inbox/fg-parallax.png`)
 
 * **Aspect Ratio:** `16:9` (matching background plate)
-* **Output Path:** `../inbox/fg-parallax.png`
+* **Output Path:** `../../../inbox/fg-parallax.png`
 
 ```text
 2D hand-painted foreground parallax overlay elements isolated on a 100% pure flat solid white background (#FFFFFF), matching 1990s Hong Kong gouache and warm dark-brown ink style. Along the top-right and top-left edges, dark night-tinted overhanging tree branches and foliage leaves; along the far-left edge, a partial weathered mossy stone pillar silhouette. Center and lower 70% of the frame must remain completely empty pure white (#FFFFFF) so characters and motorbike pass cleanly behind the foreground leaves. Zero text, zero characters, zero shadows on the white background.
