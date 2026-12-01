@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "style": "B6",
+  "renderer": "b6-production-v1",
+  "purpose": "production",
+  "stage": "needs_authoring",
+  "duration": null,
+  "fps": 30,
+  "scene": "scene.py",
+  "story": "story.json",
+  "captions": "captions.json",
+  "formats": {
+    "9:16": "formats/portrait.json"
+  },
+  "voice": null,
+  "bindings": null,
+  "character_system": {
+    "schema": "b6-character-system/1",
+    "registry": "characters.json"
+  },
+  "quality_target": "quality-target.json",
+  "caption_font_variant": "archivo-black",
+  "inputs": [
+    "motion_review.py",
+    "b6_space.py",
+    "caption_renderer.py",
+    "b6_puppet.py",
+    "b6_asset_roles.py",
+    "b6_actions.py",
+    "b6_iteration.py",
+    "b6_character_preflight.py",
+    "fonts/ArchivoBlack.ttf",
+    "fonts/OFL-ArchivoBlack.txt"
+  ],
+  "review": {
+    "status": "pending",
+    "art": null,
+    "acting": null,
+    "sound": null
+  }
+}

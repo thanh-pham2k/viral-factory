@@ -1,0 +1,43 @@
+{
+  "status": "automated_checks_passed_pending_visual_and_user_review",
+  "fingerprint": "f98cdc68410d87e6a90a8bd7f2b113b5b930d142354a4c60b8836f14d1a99a97",
+  "range": [
+    6.6,
+    9.6
+  ],
+  "duration": 3,
+  "preview_frames": 90,
+  "checked_frames": 90,
+  "arm_poses_checked": 360,
+  "straight_leg_poses_checked": 72,
+  "max_independent_prop_contact_error_px": 0,
+  "shots": {
+    "cafe-table-reveal": {
+      "first_frame": 198,
+      "last_frame": 244
+    },
+    "bun-match-out": {
+      "first_frame": 245,
+      "last_frame": 269
+    },
+    "arcade-space-reveal": {
+      "first_frame": 270,
+      "last_frame": 287
+    }
+  },
+  "raw_rgb_sha256": "36710db5222516b8bfcc0065f52dbfdfffe92683f6562011397c8426b376e1f4",
+  "voice_speed": 1,
+  "captions": "Original V90 authored semantic cues, untouched",
+  "external_media_reads": 0,
+  "limitations": [
+    "Pose envelopes are specific to the locked V90 performance, not a new-character fitting engine.",
+    "Orthographic bone depth alone does not establish good silhouette; 2D envelope, coverage, contacts and visual review are also required.",
+    "Painted clothing masks and offscreen/occluded limbs require visual review; geometry does not prove their appearance."
+  ],
+  "output": "/Users/thanhpv/Documents/Work/viral-factory/projects/b6-v90-baseline/outputs/baseline/preview.mp4",
+  "output_sha256": "0dfac9079cd13fb17c34a8833212a4296e4d7e6acfb1022b1c1e276fc5c77c74",
+  "purpose": "example-reproduction",
+  "new_story": false,
+  "example": "hong-kong-v90",
+  "note": "Explicit unchanged V90 reproduction; not evidence of a new-story production."
+}

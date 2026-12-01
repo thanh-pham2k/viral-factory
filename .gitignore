@@ -1,0 +1,6 @@
+.b6-tools/
+.b6-venv/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/

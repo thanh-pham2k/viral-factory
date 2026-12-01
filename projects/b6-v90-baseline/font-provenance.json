@@ -1,0 +1,26 @@
+{
+  "schema": "b6-font-provenance/1",
+  "fonts": [
+    {
+      "path": "source/fonts/Arial.ttf",
+      "source": "/System/Library/Fonts/Supplemental/Arial.ttf",
+      "kind": "system-local",
+      "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    },
+    {
+      "path": "source/fonts/ArialBlack.ttf",
+      "source": "/System/Library/Fonts/Supplemental/Arial Black.ttf",
+      "kind": "system-local",
+      "sha256": "7d7db3ad96a31373c1437c6ab14266f6605495544c8e663558b047521174c42e"
+    },
+    {
+      "path": "source/fonts/CourierNewBold.ttf",
+      "source": "/System/Library/Fonts/Supplemental/Courier New Bold.ttf",
+      "kind": "system-local",
+      "sha256": "500df4e46b554ae7d646e8727952fd8c7e60e94423481f6b82325cfddba2ee6a"
+    }
+  ],
+  "has_open_fallback": false,
+  "reference_pixel_equivalence": "not_verified",
+  "note": "System fonts are copied only from this user machine into this project. Open fallbacks change typography and require native visual/caption review; they do not reproduce reference pixels."
+}
